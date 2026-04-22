@@ -3,7 +3,8 @@ import 'package:path/path.dart';
 
 class DatabaseHelper {
   static const String _databaseName = 'shop_manager.db';
-  static const int _databaseVersion = 1;
+  // bumped to 2 to add purchases and supplier payments tables
+  static const int _databaseVersion = 2;
 
   // Table names
   static const String tableStore = 'store';
@@ -78,6 +79,50 @@ class DatabaseHelper {
   static const String colStockAdjustmentAdjustedBy = 'adjustedBy';
   static const String colStockAdjustmentAdjustedAt = 'adjustedAt';
 
+  // Purchases & Supplier Payments tables
+  static const String tablePurchases = 'purchases';
+  static const String tablePurchaseItems = 'purchase_items';
+  static const String tableSupplierPayments = 'supplier_payments';
+
+  // Purchases columns
+  static const String colPurchaseId = 'id';
+  static const String colPurchaseSupplierId = 'supplierId';
+  static const String colPurchaseInvoiceNumber = 'invoiceNumber';
+  static const String colPurchaseDate = 'purchaseDate';
+  static const String colPurchaseSubtotal = 'subtotal';
+  static const String colPurchaseDiscount = 'discountAmount';
+  static const String colPurchaseTax = 'taxAmount';
+  static const String colPurchaseTransport = 'transportCost';
+  static const String colPurchaseNetAmount = 'netAmount';
+  static const String colPurchasePaidAmount = 'paidAmount';
+  static const String colPurchaseRemaining = 'remainingBalance';
+  static const String colPurchasePaymentStatus = 'paymentStatus';
+  static const String colPurchaseNotes = 'notes';
+  static const String colPurchaseIsActive = 'isActive';
+  static const String colPurchaseCreatedAt = 'createdAt';
+  static const String colPurchaseUpdatedAt = 'updatedAt';
+
+  // Purchase Item columns
+  static const String colPurchaseItemId = 'id';
+  static const String colPurchaseItemPurchaseId = 'purchaseId';
+  static const String colPurchaseItemProductId = 'productId';
+  static const String colPurchaseItemQuantity = 'quantity';
+  static const String colPurchaseItemUnitPrice = 'unitPrice';
+  static const String colPurchaseItemTotalPrice = 'totalPrice';
+  static const String colPurchaseItemNotes = 'notes';
+
+  // Supplier Payment columns
+  static const String colSupplierPaymentId = 'id';
+  static const String colSupplierPaymentSupplierId = 'supplierId';
+  static const String colSupplierPaymentPurchaseId = 'purchaseId';
+  static const String colSupplierPaymentAmount = 'amount';
+  static const String colSupplierPaymentMethod = 'paymentMethod';
+  static const String colSupplierPaymentDate = 'paymentDate';
+  static const String colSupplierPaymentReference = 'referenceNumber';
+  static const String colSupplierPaymentNotes = 'notes';
+  static const String colSupplierPaymentCreatedAt = 'createdAt';
+  static const String colSupplierPaymentUpdatedAt = 'updatedAt';
+
   static final DatabaseHelper _instance = DatabaseHelper._internal();
 
   factory DatabaseHelper() {
@@ -99,7 +144,73 @@ class DatabaseHelper {
       path,
       version: _databaseVersion,
       onCreate: _onCreate,
+      onUpgrade: _onUpgrade,
     );
+  }
+
+  Future<void> _onUpgrade(Database db, int oldVersion, int newVersion) async {
+    // Handle migrations from previous versions
+    if (oldVersion < 2 && newVersion >= 2) {
+      await _createPurchaseTables(db);
+    }
+  }
+
+  Future<void> _createPurchaseTables(Database db) async {
+    // Purchases table
+    await db.execute('''
+      CREATE TABLE $tablePurchases (
+        $colPurchaseId TEXT PRIMARY KEY,
+        $colPurchaseSupplierId TEXT NOT NULL,
+        $colPurchaseInvoiceNumber TEXT,
+        $colPurchaseDate TEXT NOT NULL,
+        $colPurchaseSubtotal REAL NOT NULL,
+        $colPurchaseDiscount REAL NOT NULL,
+        $colPurchaseTax REAL NOT NULL,
+        $colPurchaseTransport REAL NOT NULL,
+        $colPurchaseNetAmount REAL NOT NULL,
+        $colPurchasePaidAmount REAL NOT NULL,
+        $colPurchaseRemaining REAL NOT NULL,
+        $colPurchasePaymentStatus TEXT NOT NULL,
+        $colPurchaseNotes TEXT,
+        $colPurchaseIsActive INTEGER NOT NULL,
+        $colPurchaseCreatedAt TEXT NOT NULL,
+        $colPurchaseUpdatedAt TEXT NOT NULL,
+        FOREIGN KEY($colPurchaseSupplierId) REFERENCES $tableSuppliers($colSupplierId)
+      )
+    ''');
+
+    // Purchase items table
+    await db.execute('''
+      CREATE TABLE $tablePurchaseItems (
+        $colPurchaseItemId TEXT PRIMARY KEY,
+        $colPurchaseItemPurchaseId TEXT NOT NULL,
+        $colPurchaseItemProductId TEXT NOT NULL,
+        $colPurchaseItemQuantity INTEGER NOT NULL,
+        $colPurchaseItemUnitPrice REAL NOT NULL,
+        $colPurchaseItemTotalPrice REAL NOT NULL,
+        $colPurchaseItemNotes TEXT,
+        FOREIGN KEY($colPurchaseItemPurchaseId) REFERENCES $tablePurchases($colPurchaseId),
+        FOREIGN KEY($colPurchaseItemProductId) REFERENCES $tableProducts($colProductId)
+      )
+    ''');
+
+    // Supplier payments table
+    await db.execute('''
+      CREATE TABLE $tableSupplierPayments (
+        $colSupplierPaymentId TEXT PRIMARY KEY,
+        $colSupplierPaymentSupplierId TEXT NOT NULL,
+        $colSupplierPaymentPurchaseId TEXT,
+        $colSupplierPaymentAmount REAL NOT NULL,
+        $colSupplierPaymentMethod TEXT NOT NULL,
+        $colSupplierPaymentDate TEXT NOT NULL,
+        $colSupplierPaymentReference TEXT,
+        $colSupplierPaymentNotes TEXT,
+        $colSupplierPaymentCreatedAt TEXT NOT NULL,
+        $colSupplierPaymentUpdatedAt TEXT NOT NULL,
+        FOREIGN KEY($colSupplierPaymentSupplierId) REFERENCES $tableSuppliers($colSupplierId),
+        FOREIGN KEY($colSupplierPaymentPurchaseId) REFERENCES $tablePurchases($colPurchaseId)
+      )
+    ''');
   }
 
   Future<void> _onCreate(Database db, int version) async {
