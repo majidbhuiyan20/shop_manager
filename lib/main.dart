@@ -7,6 +7,8 @@ import 'presentation/screens/setup/store_setup_screen.dart';
 import 'presentation/screens/product/product_setup_screen.dart';
 import 'presentation/screens/product/add_product_screen.dart';
 import 'presentation/screens/product/stock_adjustment_screen.dart';
+import 'presentation/screens/purchase/purchase_entry_screen.dart';
+import 'presentation/screens/purchase/supplier_payment_screen.dart';
 import 'presentation/providers/setup_providers.dart';
 
 void main() async {
@@ -57,6 +59,15 @@ class MyApp extends ConsumerWidget {
             final productId = settings.arguments as String;
             return MaterialPageRoute(
               builder: (_) => StockAdjustmentScreen(productId: productId),
+            );
+          case '/purchases/entry':
+            return MaterialPageRoute(
+              builder: (_) => const PurchaseEntryScreen(),
+            );
+          case '/purchases/payment':
+            final supplierId = settings.arguments as String?;
+            return MaterialPageRoute(
+              builder: (_) => SupplierPaymentScreen(supplierId: supplierId),
             );
           default:
             return null;

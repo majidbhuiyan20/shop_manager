@@ -391,7 +391,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get noProducts => 'এখনও কোনো পণ্য নেই';
 
   @override
-  String get productCreatedSuccess => 'পণ্য সফলভাবে যোগ করা হয়েছে';
+  String get productCreatedSuccess => 'পণ্য সফলভাবে তৈরি করা হয়েছে';
 
   @override
   String get productUpdatedSuccess => 'পণ্য সফলভাবে আপডেট করা হয়েছে';
@@ -400,5 +400,119 @@ class AppLocalizationsBn extends AppLocalizations {
   String get productDeletedSuccess => 'পণ্য সফলভাবে মুছে ফেলা হয়েছে';
 
   @override
-  String get stockAdjustedSuccess => 'মজুদ সফলভাবে সমন্বয় করা হয়েছে';
+  String get stockAdjustedSuccess => 'স্টক সফলভাবে সামঞ্জস্য করা হয়েছে';
+
+  @override
+  String get purchaseManagement => 'মাল ক্রয় ব্যবস্থাপনা';
+
+  @override
+  String get purchaseEntry => 'মাল ক্রয় এন্ট্রি';
+
+  @override
+  String get supplierPayment => 'সরবরাহকারী পেমেন্ট';
+
+  @override
+  String get invoiceNumber => 'ইনভয়েস নম্বর';
+
+  @override
+  String get purchaseDate => 'ক্রয়ের তারিখ';
+
+  @override
+  String get addPurchaseItem => 'আইটেম যুক্ত করুন';
+
+  @override
+  String get purchaseItems => 'ক্রয় আইটেম';
+
+  @override
+  String get quantity => 'পরিমাণ';
+
+  @override
+  String get unitPrice => 'প্রতি ইউনিট দাম';
+
+  @override
+  String get totalPrice => 'মোট দাম';
+
+  @override
+  String get discountAmount => 'ছাড়';
+
+  @override
+  String get taxAmount => 'ট্যাক্স';
+
+  @override
+  String get transportCost => 'পরিবহন খরচ';
+
+  @override
+  String get subtotal => 'মোট';
+
+  @override
+  String get netAmount => 'নেট পরিমাণ';
+
+  @override
+  String get amountPaid => 'প্রদত্ত পরিমাণ';
+
+  @override
+  String get pendingAmount => 'বাকি পরিমাণ';
+
+  @override
+  String get paymentMethod => 'পেমেন্ট পদ্ধতি';
+
+  @override
+  String get paymentMethodCash => 'নগদ';
+
+  @override
+  String get paymentMethodBank => 'ব্যাংক ট্রান্সফার';
+
+  @override
+  String get paymentMethodMobile => 'মোবাইল ব্যাংকিং';
+
+  @override
+  String get paymentMethodCheck => 'চেক';
+
+  @override
+  String get referenceNumber => 'রেফারেন্স নম্বর';
+
+  @override
+  String get purchaseHistory => 'ক্রয়ের ইতিহাস';
+
+  @override
+  String get paymentStatus => 'পেমেন্ট স্থিতি';
+
+  @override
+  String get paymentStatusFull => 'সম্পূর্ণ পেমেন্ট';
+
+  @override
+  String get paymentStatusPartial => 'আংশিক পেমেন্ট';
+
+  @override
+  String get paymentStatusPending => 'অপেক্ষমাণ';
+
+  @override
+  String get remainingBalance => 'বাকি ব্যালেন্স';
+
+  @override
+  String get recordPayment => 'পেমেন্ট রেকর্ড করুন';
+
+  @override
+  String get paymentRecorded => 'পেমেন্ট সফলভাবে রেকর্ড করা হয়েছে';
+
+  @override
+  String get purchaseCreatedSuccess => 'ক্রয় সফলভাবে তৈরি করা হয়েছে';
+
+  @override
+  String get purchaseUpdatedSuccess => 'ক্রয় সফলভাবে আপডেট করা হয়েছে';
+
+  @override
+  String get purchaseDeletedSuccess => 'ক্রয় সফলভাবে মুছে ফেলা হয়েছে';
+
+  @override
+  String get noPurchases => 'এখনও কোনো ক্রয় নেই';
+
+  @override
+  String get noPayments => 'কোনো পেমেন্ট রেকর্ড করা হয়নি';
+
+  @override
+  String get selectProduct => 'পণ্য নির্বাচন করুন';
+
+  @override
+  String get add => 'যোগ করুন';
 }

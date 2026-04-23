@@ -397,4 +397,118 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get stockAdjustedSuccess => 'تم تعديل المخزون بنجاح';
+
+  @override
+  String get purchaseManagement => 'إدارة المشتريات';
+
+  @override
+  String get purchaseEntry => 'إدخال المشترية';
+
+  @override
+  String get supplierPayment => 'دفع الموردين';
+
+  @override
+  String get invoiceNumber => 'رقم الفاتورة';
+
+  @override
+  String get purchaseDate => 'تاريخ الشراء';
+
+  @override
+  String get addPurchaseItem => 'إضافة عنصر';
+
+  @override
+  String get purchaseItems => 'عناصر الشراء';
+
+  @override
+  String get quantity => 'الكمية';
+
+  @override
+  String get unitPrice => 'سعر الوحدة';
+
+  @override
+  String get totalPrice => 'السعر الإجمالي';
+
+  @override
+  String get discountAmount => 'الخصم';
+
+  @override
+  String get taxAmount => 'الضريبة';
+
+  @override
+  String get transportCost => 'تكلفة النقل';
+
+  @override
+  String get subtotal => 'المجموع الفرعي';
+
+  @override
+  String get netAmount => 'المبلغ الصافي';
+
+  @override
+  String get amountPaid => 'المبلغ المدفوع';
+
+  @override
+  String get pendingAmount => 'المبلغ المعلق';
+
+  @override
+  String get paymentMethod => 'طريقة الدفع';
+
+  @override
+  String get paymentMethodCash => 'نقد';
+
+  @override
+  String get paymentMethodBank => 'تحويل بنكي';
+
+  @override
+  String get paymentMethodMobile => 'الخدمات المصرفية عبر الهاتف المحمول';
+
+  @override
+  String get paymentMethodCheck => 'الشيك';
+
+  @override
+  String get referenceNumber => 'رقم المرجع';
+
+  @override
+  String get purchaseHistory => 'سجل المشتريات';
+
+  @override
+  String get paymentStatus => 'حالة الدفع';
+
+  @override
+  String get paymentStatusFull => 'مدفوع بالكامل';
+
+  @override
+  String get paymentStatusPartial => 'مدفوع جزئيًا';
+
+  @override
+  String get paymentStatusPending => 'قيد الانتظار';
+
+  @override
+  String get remainingBalance => 'الرصيد المتبقي';
+
+  @override
+  String get recordPayment => 'تسجيل الدفع';
+
+  @override
+  String get paymentRecorded => 'تم تسجيل الدفع بنجاح';
+
+  @override
+  String get purchaseCreatedSuccess => 'تم إنشاء المشترية بنجاح';
+
+  @override
+  String get purchaseUpdatedSuccess => 'تم تحديث المشترية بنجاح';
+
+  @override
+  String get purchaseDeletedSuccess => 'تم حذف المشترية بنجاح';
+
+  @override
+  String get noPurchases => 'لا توجد مشتريات بعد';
+
+  @override
+  String get noPayments => 'لم يتم تسجيل أي دفعات';
+
+  @override
+  String get selectProduct => 'اختر منتج';
+
+  @override
+  String get add => 'إضافة';
 }

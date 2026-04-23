@@ -6,18 +6,24 @@ import '../../data/datasources/unit_local_datasource.dart';
 import '../../data/datasources/supplier_local_datasource.dart';
 import '../../data/datasources/product_local_datasource.dart';
 import '../../data/datasources/stock_adjustment_local_datasource.dart';
+import '../../data/datasources/purchase_local_datasource.dart';
+import '../../data/datasources/supplier_payment_local_datasource.dart';
 import '../../data/repositories/store_repository_impl.dart';
 import '../../data/repositories/category_repository_impl.dart';
 import '../../data/repositories/unit_repository_impl.dart';
 import '../../data/repositories/supplier_repository_impl.dart';
 import '../../data/repositories/product_repository_impl.dart';
 import '../../data/repositories/stock_adjustment_repository_impl.dart';
+import '../../data/repositories/purchase_repository_impl.dart';
+import '../../data/repositories/supplier_payment_repository_impl.dart';
 import '../../domain/repositories/store_repository.dart';
 import '../../domain/repositories/category_repository.dart';
 import '../../domain/repositories/unit_repository.dart';
 import '../../domain/repositories/supplier_repository.dart';
 import '../../domain/repositories/product_repository.dart';
 import '../../domain/repositories/stock_adjustment_repository.dart';
+import '../../domain/repositories/purchase_repository.dart';
+import '../../domain/repositories/supplier_payment_repository.dart';
 
 // Database provider
 final databaseHelperProvider = Provider((ref) {
@@ -78,4 +84,26 @@ final stockAdjustmentRepositoryProvider =
     Provider<StockAdjustmentRepository>((ref) {
   return StockAdjustmentRepositoryImpl(
       ref.watch(stockAdjustmentLocalDataSourceProvider));
+});
+
+// Purchase data source
+final purchaseLocalDataSourceProvider = Provider((ref) {
+  return PurchaseLocalDataSource(ref.watch(databaseHelperProvider));
+});
+
+// Supplier payment data source
+final supplierPaymentLocalDataSourceProvider = Provider((ref) {
+  return SupplierPaymentLocalDataSource(ref.watch(databaseHelperProvider));
+});
+
+// Purchase repository
+final purchaseRepositoryProvider = Provider<PurchaseRepository>((ref) {
+  return PurchaseRepositoryImpl(ref.watch(purchaseLocalDataSourceProvider));
+});
+
+// Supplier payment repository
+final supplierPaymentRepositoryProvider =
+    Provider<SupplierPaymentRepository>((ref) {
+  return SupplierPaymentRepositoryImpl(
+      ref.watch(supplierPaymentLocalDataSourceProvider));
 });

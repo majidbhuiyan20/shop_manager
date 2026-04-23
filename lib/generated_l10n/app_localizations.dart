@@ -875,6 +875,234 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Stock adjusted successfully'**
   String get stockAdjustedSuccess;
+
+  /// No description provided for @purchaseManagement.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase Management'**
+  String get purchaseManagement;
+
+  /// No description provided for @purchaseEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase Entry'**
+  String get purchaseEntry;
+
+  /// No description provided for @supplierPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Supplier Payment'**
+  String get supplierPayment;
+
+  /// No description provided for @invoiceNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Invoice Number'**
+  String get invoiceNumber;
+
+  /// No description provided for @purchaseDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase Date'**
+  String get purchaseDate;
+
+  /// No description provided for @addPurchaseItem.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Item'**
+  String get addPurchaseItem;
+
+  /// No description provided for @purchaseItems.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase Items'**
+  String get purchaseItems;
+
+  /// No description provided for @quantity.
+  ///
+  /// In en, this message translates to:
+  /// **'Quantity'**
+  String get quantity;
+
+  /// No description provided for @unitPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Unit Price'**
+  String get unitPrice;
+
+  /// No description provided for @totalPrice.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Price'**
+  String get totalPrice;
+
+  /// No description provided for @discountAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Discount'**
+  String get discountAmount;
+
+  /// No description provided for @taxAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Tax'**
+  String get taxAmount;
+
+  /// No description provided for @transportCost.
+  ///
+  /// In en, this message translates to:
+  /// **'Transport Cost'**
+  String get transportCost;
+
+  /// No description provided for @subtotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Subtotal'**
+  String get subtotal;
+
+  /// No description provided for @netAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Net Amount'**
+  String get netAmount;
+
+  /// No description provided for @amountPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount Paid'**
+  String get amountPaid;
+
+  /// No description provided for @pendingAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Amount'**
+  String get pendingAmount;
+
+  /// No description provided for @paymentMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment Method'**
+  String get paymentMethod;
+
+  /// No description provided for @paymentMethodCash.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash'**
+  String get paymentMethodCash;
+
+  /// No description provided for @paymentMethodBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank Transfer'**
+  String get paymentMethodBank;
+
+  /// No description provided for @paymentMethodMobile.
+  ///
+  /// In en, this message translates to:
+  /// **'Mobile Banking'**
+  String get paymentMethodMobile;
+
+  /// No description provided for @paymentMethodCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Check'**
+  String get paymentMethodCheck;
+
+  /// No description provided for @referenceNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Reference Number'**
+  String get referenceNumber;
+
+  /// No description provided for @purchaseHistory.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase History'**
+  String get purchaseHistory;
+
+  /// No description provided for @paymentStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment Status'**
+  String get paymentStatus;
+
+  /// No description provided for @paymentStatusFull.
+  ///
+  /// In en, this message translates to:
+  /// **'Fully Paid'**
+  String get paymentStatusFull;
+
+  /// No description provided for @paymentStatusPartial.
+  ///
+  /// In en, this message translates to:
+  /// **'Partially Paid'**
+  String get paymentStatusPartial;
+
+  /// No description provided for @paymentStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get paymentStatusPending;
+
+  /// No description provided for @remainingBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Remaining Balance'**
+  String get remainingBalance;
+
+  /// No description provided for @recordPayment.
+  ///
+  /// In en, this message translates to:
+  /// **'Record Payment'**
+  String get recordPayment;
+
+  /// No description provided for @paymentRecorded.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment recorded successfully'**
+  String get paymentRecorded;
+
+  /// No description provided for @purchaseCreatedSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase created successfully'**
+  String get purchaseCreatedSuccess;
+
+  /// No description provided for @purchaseUpdatedSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase updated successfully'**
+  String get purchaseUpdatedSuccess;
+
+  /// No description provided for @purchaseDeletedSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Purchase deleted successfully'**
+  String get purchaseDeletedSuccess;
+
+  /// No description provided for @noPurchases.
+  ///
+  /// In en, this message translates to:
+  /// **'No purchases yet'**
+  String get noPurchases;
+
+  /// No description provided for @noPayments.
+  ///
+  /// In en, this message translates to:
+  /// **'No payments recorded'**
+  String get noPayments;
+
+  /// No description provided for @selectProduct.
+  ///
+  /// In en, this message translates to:
+  /// **'Select Product'**
+  String get selectProduct;
+
+  /// No description provided for @add.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get add;
 }
 
 class _AppLocalizationsDelegate

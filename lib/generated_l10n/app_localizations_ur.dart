@@ -399,4 +399,118 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get stockAdjustedSuccess => 'اسٹاک کامیابی سے ترمیم ہوگیا';
+
+  @override
+  String get purchaseManagement => 'خریداری کی تدوین';
+
+  @override
+  String get purchaseEntry => 'خریداری کی اندراج';
+
+  @override
+  String get supplierPayment => 'سپلائی کار کی ادائیگی';
+
+  @override
+  String get invoiceNumber => 'انوائس نمبر';
+
+  @override
+  String get purchaseDate => 'خریداری کی تاریخ';
+
+  @override
+  String get addPurchaseItem => 'شے شامل کریں';
+
+  @override
+  String get purchaseItems => 'خریداری کی اشیاء';
+
+  @override
+  String get quantity => 'مقدار';
+
+  @override
+  String get unitPrice => 'ایک کی قیمت';
+
+  @override
+  String get totalPrice => 'کل قیمت';
+
+  @override
+  String get discountAmount => 'رعایت';
+
+  @override
+  String get taxAmount => 'ٹیکس';
+
+  @override
+  String get transportCost => 'ڈھونے کی لاگت';
+
+  @override
+  String get subtotal => 'کل';
+
+  @override
+  String get netAmount => 'خالص رقم';
+
+  @override
+  String get amountPaid => 'ادا کی گئی رقم';
+
+  @override
+  String get pendingAmount => 'زیر التوا رقم';
+
+  @override
+  String get paymentMethod => 'ادائیگی کا طریقہ';
+
+  @override
+  String get paymentMethodCash => 'نقد';
+
+  @override
+  String get paymentMethodBank => 'بینک ٹرانسفر';
+
+  @override
+  String get paymentMethodMobile => 'موبائل بینکنگ';
+
+  @override
+  String get paymentMethodCheck => 'چیک';
+
+  @override
+  String get referenceNumber => 'حوالہ نمبر';
+
+  @override
+  String get purchaseHistory => 'خریداری کی تاریخ';
+
+  @override
+  String get paymentStatus => 'ادائیگی کی حالت';
+
+  @override
+  String get paymentStatusFull => 'مکمل ادائیگی';
+
+  @override
+  String get paymentStatusPartial => 'جزوی ادائیگی';
+
+  @override
+  String get paymentStatusPending => 'زیر التوا';
+
+  @override
+  String get remainingBalance => 'باقی بقایا';
+
+  @override
+  String get recordPayment => 'ادائیگی ریکارڈ کریں';
+
+  @override
+  String get paymentRecorded => 'ادائیگی کامیابی سے ریکارڈ کی گئی';
+
+  @override
+  String get purchaseCreatedSuccess => 'خریداری کامیابی سے بنائی گئی';
+
+  @override
+  String get purchaseUpdatedSuccess => 'خریداری کامیابی سے اپ ڈیٹ کی گئی';
+
+  @override
+  String get purchaseDeletedSuccess => 'خریداری کامیابی سے حذف ہوگئی';
+
+  @override
+  String get noPurchases => 'ابھی کوئی خریداری نہیں';
+
+  @override
+  String get noPayments => 'کوئی ادائیگی ریکارڈ نہیں کی گئی';
+
+  @override
+  String get selectProduct => 'پروڈکٹ منتخب کریں';
+
+  @override
+  String get add => 'شامل کریں';
 }

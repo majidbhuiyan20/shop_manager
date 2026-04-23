@@ -1,7 +1,7 @@
 class SupplierPayment {
   final String id;
   final String supplierId;
-  final String purchaseId;
+  final String? purchaseId; // Nullable for general payments not tied to a purchase
   final double amount;
   final String paymentMethod; // 'cash', 'bank', 'mobile_banking', 'check'
   final DateTime paymentDate;
@@ -13,7 +13,7 @@ class SupplierPayment {
   SupplierPayment({
     required this.id,
     required this.supplierId,
-    required this.purchaseId,
+    this.purchaseId,
     required this.amount,
     required this.paymentMethod,
     required this.paymentDate,

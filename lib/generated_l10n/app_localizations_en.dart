@@ -397,4 +397,118 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get stockAdjustedSuccess => 'Stock adjusted successfully';
+
+  @override
+  String get purchaseManagement => 'Purchase Management';
+
+  @override
+  String get purchaseEntry => 'Purchase Entry';
+
+  @override
+  String get supplierPayment => 'Supplier Payment';
+
+  @override
+  String get invoiceNumber => 'Invoice Number';
+
+  @override
+  String get purchaseDate => 'Purchase Date';
+
+  @override
+  String get addPurchaseItem => 'Add Item';
+
+  @override
+  String get purchaseItems => 'Purchase Items';
+
+  @override
+  String get quantity => 'Quantity';
+
+  @override
+  String get unitPrice => 'Unit Price';
+
+  @override
+  String get totalPrice => 'Total Price';
+
+  @override
+  String get discountAmount => 'Discount';
+
+  @override
+  String get taxAmount => 'Tax';
+
+  @override
+  String get transportCost => 'Transport Cost';
+
+  @override
+  String get subtotal => 'Subtotal';
+
+  @override
+  String get netAmount => 'Net Amount';
+
+  @override
+  String get amountPaid => 'Amount Paid';
+
+  @override
+  String get pendingAmount => 'Pending Amount';
+
+  @override
+  String get paymentMethod => 'Payment Method';
+
+  @override
+  String get paymentMethodCash => 'Cash';
+
+  @override
+  String get paymentMethodBank => 'Bank Transfer';
+
+  @override
+  String get paymentMethodMobile => 'Mobile Banking';
+
+  @override
+  String get paymentMethodCheck => 'Check';
+
+  @override
+  String get referenceNumber => 'Reference Number';
+
+  @override
+  String get purchaseHistory => 'Purchase History';
+
+  @override
+  String get paymentStatus => 'Payment Status';
+
+  @override
+  String get paymentStatusFull => 'Fully Paid';
+
+  @override
+  String get paymentStatusPartial => 'Partially Paid';
+
+  @override
+  String get paymentStatusPending => 'Pending';
+
+  @override
+  String get remainingBalance => 'Remaining Balance';
+
+  @override
+  String get recordPayment => 'Record Payment';
+
+  @override
+  String get paymentRecorded => 'Payment recorded successfully';
+
+  @override
+  String get purchaseCreatedSuccess => 'Purchase created successfully';
+
+  @override
+  String get purchaseUpdatedSuccess => 'Purchase updated successfully';
+
+  @override
+  String get purchaseDeletedSuccess => 'Purchase deleted successfully';
+
+  @override
+  String get noPurchases => 'No purchases yet';
+
+  @override
+  String get noPayments => 'No payments recorded';
+
+  @override
+  String get selectProduct => 'Select Product';
+
+  @override
+  String get add => 'Add';
 }

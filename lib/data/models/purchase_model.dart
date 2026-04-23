@@ -1,4 +1,3 @@
-import 'package:uuid/uuid.dart';
 import '../../domain/entities/purchase.dart';
 import 'purchase_item_model.dart';
 
